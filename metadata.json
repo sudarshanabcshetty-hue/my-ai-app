@@ -1,0 +1,5 @@
+{
+  "name": "Return Filing Tracker",
+  "description": "A professional dashboard to track various return filings (GST, PT, ESI & PF, TDS, RERA) for multiple clients with real-time status tracking and assignee management.",
+  "requestFramePermissions": []
+}
